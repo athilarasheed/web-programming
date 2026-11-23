@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Striped table</title>
+  <style>
+    #studentTable {
+      width: 100%;
+      font-family: Arial, sans-serif;
+      border-collapse: collapse;
+    }
+
+    #studentTable tr,
+    #studentTable th,
+    #studentTable td {
+      border: 1px solid #333;
+    }
+
+    #studentTable th {
+      padding: 15px;
+      text-align: left;
+      background-color: green;
+      color: white;
+    }
+
+    #studentTable td {
+      padding: 12px;
+    }
+   #studentTable tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    #studentTable tr:hover {
+      background-color: grey;
+    }
+  </style>
+</head>
+
+<body>
+
+  <table id="studentTable">
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Course</th>
+      <th>Place</th>
+    </tr>
+
+    <tr>
+      <td>Neha</td>
+      <td>21</td>
+      <td>B.Tech</td>
+      <td>Aluva</td>
+    </tr>
+
+    <tr>
+      <td>Arun</td>
+      <td>23</td>
+      <td>M.Tech</td>
+      <td>Edappally</td>
+    </tr>
+
+    <tr>
+      <td>Sara</td>
+      <td>22</td>
+      <td>MCA</td>
+      <td>Kaloor</td>
+    </tr>
+    
+    <tr>
+      <td>John</td>
+      <td>24</td>
+      <td>MBA</td>
+      <td>Vytila</td>
+    </tr>
+  </table>
+
+</body>
+</html>
+

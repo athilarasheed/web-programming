@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plant Image Map</title>
+</head>
+<body>
+
+    <h2>Plant Diagram</h2>
+    <p>Click on the roots, leaves, or fruits to see their details.</p>
+
+    <img src="plant.jpeg"
+         alt="Plant Diagram"
+         usemap="#plantmap"
+         width="270"
+         height="470">
+
+    <map name="plantmap">
+
+        
+        <area shape="rect"
+              coords="30,300,135,450"
+              href="rectangle.html"
+              alt="Roots">
+
+        
+        <area shape="poly"
+              coords="145,90,225,110,200,165,160,145"
+              href="polygon.html"
+              alt="Flower">
+
+        
+        <area shape="circle"
+              coords="110,140,30"
+              href="circle.html"
+              alt="Leaf">
+
+    </map>
+
+</body>
+</html>
+
