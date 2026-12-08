@@ -1,0 +1,23 @@
+<html>
+<head>
+    <title>Book Information</title>
+</head>
+<body>
+ <h2>Enter Book Information</h2>
+ <form method="POST" action="insert.php">
+ Accession Number:
+<input type="number" name="accession_no" required><br><br>
+ Title:
+<input type="text" name="title" required><br><br>
+Authors:
+<input type="text" name="authors" required><br><br>
+ Edition:
+<input type="text" name="edition" required><br><br>
+Publisher:
+<input type="text" name="publisher" required><br><br>
+ <input type="submit" value="Save Book">
+ </form>
+ <br>
+ <a href=''>Search Books</a>
+ </body>
+</html>
